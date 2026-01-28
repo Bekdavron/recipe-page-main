@@ -1,0 +1,156 @@
+/* ===== FONT FACE DEFINITIONS ===== */
+@font-face {
+  font-family: 'Young Serif';
+  src: url('../assets/fonts/young-serif/YoungSerif-Regular.woff2') format('woff2'),
+       url('../assets/fonts/young-serif/YoungSerif-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('../assets/fonts/outfit/Outfit-Regular.woff2') format('woff2'),
+       url('../assets/fonts/outfit/Outfit-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('../assets/fonts/outfit/Outfit-SemiBold.woff2') format('woff2'),
+       url('../assets/fonts/outfit/Outfit-SemiBold.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('../assets/fonts/outfit/Outfit-Bold.woff2') format('woff2'),
+       url('../assets/fonts/outfit/Outfit-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== CSS VARIABLES ===== */
+:root {
+  /* Ranglar */
+  --white: hsl(0, 0%, 100%);
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+  --brown-800: hsl(14, 45%, 36%);
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+  
+  /* Font o'zgaruvchilari */
+  --font-heading: 'Young Serif', serif;
+  --font-body: 'Outfit', sans-serif;
+  
+  /* O'lchamlar */
+  --font-size-base: 16px;
+  --container-mobile: 375px;
+  --container-desktop: 1440px;
+}
+
+/* ===== BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--stone-600);
+  background-color: var(--stone-100);
+  
+  /* Mobile first - minimal padding */
+  padding: 0 1rem;
+  min-height: 100vh;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  color: var(--stone-900);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  color: var(--brown-800);
+  margin: 1.5rem 0 1rem;
+}
+
+h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--rose-800);
+  font-size: 1.25rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (min-width: 1440px) {
+  body {
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0; */
+  }
+  
+  .container {
+    max-width: 736px;
+    background-color: var(--white);
+    border-radius: 24px;
+    padding: 40px;
+    margin: 123px auto;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+.recipe-image {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+.prep-time{
+  background-color: var(--rose-50);
+  padding: 16px;
+  border-radius: 8px;
+}
+.prep-time__list,.ingredients-list {
+  margin-left: 15px;
+ 
+}
+.prep-time__list li {
+ 
+}
+.prep-time__label {
+  font-weight: 600;
+  margin-right: 8px;
+  
+}
